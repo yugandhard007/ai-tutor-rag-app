@@ -5,6 +5,10 @@ and **LangGraph** from their official documentation, with a link for every claim
 when to search, what to search for, and when to open a page and read further, instead of the usual
 retrieve-once-and-hope pipeline.
 
+**Demo** (live run: the agent searches the docs, reads pages and answers with links, then handles a follow-up; recorded with Claude): [full video with captions](assets/demo.mp4)
+
+![Demo](assets/demo.gif)
+
 The project's focus is **measurement**: a labelled set of 60 questions, a retrieval benchmark
 (BM25 vs dense vs hybrid), and an end-to-end benchmark that compares the agent with a one-shot RAG
 baseline on correctness, groundedness, link validity, latency and cost.
