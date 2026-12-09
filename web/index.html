@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Tutor · Computer Vision & Agents</title>
+<script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+<style>
+  :root { --bg:#0f1115; --panel:#171a21; --line:#262b36; --text:#e6e8ee; --muted:#9097a6; --accent:#4f8cff; --ok:#3fb68b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:14px 24px; border-bottom:1px solid var(--line); display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; font-weight:600; }
+  header .meta { color:var(--muted); font-size:13px; margin-left:auto; }
+  .sources label { margin-right:12px; font-size:14px; cursor:pointer; user-select:none; }
+  main { max-width:880px; margin:0 auto; padding:20px 24px 140px; }
+  .msg { margin:18px 0; }
+  .user { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 14px; }
+  .steps { font:12.5px/1.5 ui-monospace, Menlo, monospace; color:var(--muted); border-left:2px solid var(--line); padding-left:10px; margin:8px 0; }
+  .steps .done::before { content:"✓ "; color:var(--ok); }
+  .answer pre { background:#0b0d11; border:1px solid var(--line); padding:12px; border-radius:8px; overflow:auto; }
+  .answer code { font-family:ui-monospace, Menlo, monospace; font-size:13px; }
+  .answer a, .cites a { color:var(--accent); }
+  .cites { font-size:13px; color:var(--muted); margin-top:8px; }
+  .cites span { display:inline-block; margin:2px 8px 2px 0; }
+  .error { color:#ff7b72; }
+  form { position:fixed; bottom:0; left:0; right:0; background:linear-gradient(transparent, var(--bg) 30%); padding:24px; }
+  form div { max-width:880px; margin:0 auto; display:flex; gap:8px; }
+  textarea { flex:1; resize:none; height:52px; background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:12px; font:inherit; }
+  button { background:var(--accent); color:white; border:0; border-radius:10px; padding:0 20px; font-weight:600; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:default; }
+  .hint { color:var(--muted); font-size:14px; }
+  .hint li { cursor:pointer; } .hint li:hover { color:var(--text); }
+</style>
+</head>
+<body>
+<header>
+  <h1>AI Tutor</h1>
+  <div class="sources" id="sources"></div>
+  <div class="meta" id="meta"></div>
+</header>
+<main id="chat">
+  <div class="hint">
+    <p>Ask about Ultralytics YOLO, Roboflow Supervision or LangGraph. Answers are grounded in the official docs, with links. Try:</p>
+    <ul id="examples">
+      <li>How do I keep the same track IDs across video frames with YOLO?</li>
+      <li>Count vehicles crossing a line with Supervision, step by step.</li>
+      <li>What's the difference between a checkpointer and a store in LangGraph?</li>
+      <li>Which YOLO export format should I use for a Raspberry Pi?</li>
+    </ul>
+  </div>
+</main>
+<form id="form">
+  <div><textarea id="input" placeholder="Ask a question… (Enter to send, Shift+Enter for a new line)"></textarea><button id="send">Ask</button></div>
+</form>
+<script>
+const chat = document.getElementById("chat"), input = document.getElementById("input"), send = document.getElementById("send");
+let threadId = null;
+
+fetch("/api/config").then(r => r.json()).then(cfg => {
+  document.getElementById("meta").textContent = `${cfg.model} · ${cfg.embeddings}`;
+  document.getElementById("sources").innerHTML = cfg.sources.map(s =>
+    `<label><input type="checkbox" value="${s.key}" checked> ${s.label}</label>`).join("");
+});
+document.getElementById("examples").addEventListener("click", e => { if (e.target.tagName === "LI") { input.value = e.target.textContent; ask(); } });
+input.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
+document.getElementById("form").addEventListener("submit", e => { e.preventDefault(); ask(); });
+
+const el = (cls, html = "") => { const d = document.createElement("div"); d.className = cls; d.innerHTML = html; return d; };
+const render = md => DOMPurify.sanitize(marked.parse(md));
+const describe = (name, args) => name === "search_docs" ? `search “${args.query}”`
+  : name === "find_in_docs" ? `find “${args.text}”${args.source ? " in " + args.source : ""}`
+  : name === "read_page" ? `read ${args.page_id} (lines ${args.start_line ?? 1}–${args.end_line ?? 150})`
+  : `${name} ${JSON.stringify(args)}`;
+
+async function ask() {
+  const message = input.value.trim();
+  if (!message || send.disabled) return;
+  document.querySelector(".hint")?.remove();
+  input.value = ""; send.disabled = true;
+  const sources = [...document.querySelectorAll("#sources input:checked")].map(i => i.value);
+  const turn = el("msg"); turn.appendChild(el("user")).textContent = message;
+  const steps = turn.appendChild(el("steps")), answer = turn.appendChild(el("answer")), cites = turn.appendChild(el("cites"));
+  chat.appendChild(turn); turn.scrollIntoView({ behavior: "smooth" });
+
+  let text = "";
+  const stepRows = {};
+  try {
+    const res = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message, sources, ...(threadId ? { thread_id: threadId } : {}) }) });
+    const reader = res.body.getReader(), decoder = new TextDecoder();
+    let buffer = "";
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+      const events = buffer.split("\n\n"); buffer = events.pop();
+      for (const raw of events) {
+        if (!raw.startsWith("data: ")) continue;
+        const ev = JSON.parse(raw.slice(6));
+        if (ev.type === "thread") threadId = ev.thread_id;
+        else if (ev.type === "tool-call") { stepRows[ev.id] = steps.appendChild(el("")); stepRows[ev.id].textContent = describe(ev.name, ev.args); }
+        else if (ev.type === "tool-result") stepRows[ev.id]?.classList.add("done");
+        else if (ev.type === "text") { text += ev.delta; answer.innerHTML = render(text); }
+        else if (ev.type === "sources" && ev.sources.length) cites.innerHTML = "Sources: " + ev.sources.slice(0, 8).map(s =>
+          `<span><a href="${encodeURI(s.url)}" target="_blank" rel="noopener">${DOMPurify.sanitize(s.title)}</a></span>`).join("");
+        else if (ev.type === "error") answer.appendChild(el("error")).textContent = ev.message;
+      }
+    }
+  } catch (err) { answer.appendChild(el("error")).textContent = String(err); }
+  if (!steps.children.length) steps.remove();
+  send.disabled = false; input.focus();
+}
+</script>
+</body>
+</html>

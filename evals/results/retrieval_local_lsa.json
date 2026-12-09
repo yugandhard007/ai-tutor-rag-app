@@ -1,0 +1,3047 @@
+{
+ "embeddings": "local:lsa",
+ "n_questions": 57,
+ "top_k": 6,
+ "modes": {
+  "bm25": {
+   "overall": {
+    "hit@1": 0.579,
+    "hit@3": 0.86,
+    "hit@6": 0.912,
+    "mrr": 0.718,
+    "group_recall": 0.886
+   },
+   "by_category": {
+    "howto": {
+     "hit@1": 0.615,
+     "hit@3": 0.846,
+     "hit@6": 1.0,
+     "mrr": 0.769,
+     "group_recall": 1.0,
+     "n": 13
+    },
+    "identifier": {
+     "hit@1": 0.65,
+     "hit@3": 0.95,
+     "hit@6": 0.95,
+     "mrr": 0.783,
+     "group_recall": 0.95,
+     "n": 20
+    },
+    "multi": {
+     "hit@1": 0.0,
+     "hit@3": 0.5,
+     "hit@6": 0.75,
+     "mrr": 0.271,
+     "group_recall": 0.375,
+     "n": 4
+    },
+    "paraphrase": {
+     "hit@1": 0.6,
+     "hit@3": 0.85,
+     "hit@6": 0.85,
+     "mrr": 0.708,
+     "group_recall": 0.85,
+     "n": 20
+    }
+   },
+   "latency_ms_p50": 30.2
+  },
+  "dense": {
+   "overall": {
+    "hit@1": 0.491,
+    "hit@3": 0.579,
+    "hit@6": 0.737,
+    "mrr": 0.565,
+    "group_recall": 0.711
+   },
+   "by_category": {
+    "howto": {
+     "hit@1": 0.538,
+     "hit@3": 0.692,
+     "hit@6": 0.769,
+     "mrr": 0.618,
+     "group_recall": 0.769,
+     "n": 13
+    },
+    "identifier": {
+     "hit@1": 0.45,
+     "hit@3": 0.45,
+     "hit@6": 0.7,
+     "mrr": 0.503,
+     "group_recall": 0.7,
+     "n": 20
+    },
+    "multi": {
+     "hit@1": 0.5,
+     "hit@3": 0.5,
+     "hit@6": 0.75,
+     "mrr": 0.562,
+     "group_recall": 0.375,
+     "n": 4
+    },
+    "paraphrase": {
+     "hit@1": 0.5,
+     "hit@3": 0.65,
+     "hit@6": 0.75,
+     "mrr": 0.592,
+     "group_recall": 0.75,
+     "n": 20
+    }
+   },
+   "latency_ms_p50": 9.9
+  },
+  "hybrid": {
+   "overall": {
+    "hit@1": 0.526,
+    "hit@3": 0.825,
+    "hit@6": 0.912,
+    "mrr": 0.692,
+    "group_recall": 0.895
+   },
+   "by_category": {
+    "howto": {
+     "hit@1": 0.538,
+     "hit@3": 0.846,
+     "hit@6": 0.846,
+     "mrr": 0.692,
+     "group_recall": 0.846,
+     "n": 13
+    },
+    "identifier": {
+     "hit@1": 0.5,
+     "hit@3": 0.85,
+     "hit@6": 1.0,
+     "mrr": 0.708,
+     "group_recall": 1.0,
+     "n": 20
+    },
+    "multi": {
+     "hit@1": 0.5,
+     "hit@3": 0.5,
+     "hit@6": 0.75,
+     "mrr": 0.542,
+     "group_recall": 0.5,
+     "n": 4
+    },
+    "paraphrase": {
+     "hit@1": 0.55,
+     "hit@3": 0.85,
+     "hit@6": 0.9,
+     "mrr": 0.704,
+     "group_recall": 0.9,
+     "n": 20
+    }
+   },
+   "latency_ms_p50": 40.7
+  }
+ },
+ "per_question": [
+  {
+   "id": "q01",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "supervision/how_to/count_in_zone.md",
+    "supervision/detection/tools/polygon_zone.md",
+    "supervision/detection/tools/smoother.md",
+    "ultralytics/inference/index.md"
+   ]
+  },
+  {
+   "id": "q02",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "supervision/detection/tools/polygon_zone.md",
+    "supervision/detection/tools/line_zone.md",
+    "supervision/detection/tools/inference_slicer.md",
+    "supervision/detection/tools/smoother.md",
+    "supervision/contributing/ai_assisted.md",
+    "langgraph/interrupts.md"
+   ]
+  },
+  {
+   "id": "q03",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/integrations/nxp.md",
+    "ultralytics/guides/raspberry-pi.md",
+    "ultralytics/integrations/ncnn.md",
+    "ultralytics/guides/raspberry-pi.md",
+    "ultralytics/integrations/nxp.md",
+    "ultralytics/integrations/xilinx.md"
+   ]
+  },
+  {
+   "id": "q04",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/integrations/ray-tune.md",
+    "ultralytics/usage/callbacks.md",
+    "supervision/how_to/benchmark_a_model.md",
+    "ultralytics/modes/train.md",
+    "ultralytics/integrations/mlflow.md"
+   ]
+  },
+  {
+   "id": "q05",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-data-augmentation.md",
+    "ultralytics/modes/train.md",
+    "supervision/how_to/fuse_detections.md",
+    "ultralytics/models/yolov4.md",
+    "ultralytics/guides/yolo-data-augmentation.md",
+    "supervision/depth/annotators.md"
+   ]
+  },
+  {
+   "id": "q06",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-performance-metrics.md",
+    "ultralytics/guides/yolo-performance-metrics.md",
+    "ultralytics/guides/region-counting.md",
+    "ultralytics/modes/val.md",
+    "ultralytics/tasks/detect.md",
+    "ultralytics/guides/model-evaluation-insights.md"
+   ]
+  },
+  {
+   "id": "q07",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/detect/visdrone.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/inference/index.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/modes/predict.md",
+    "ultralytics/guides/object-cropping.md"
+   ]
+  },
+  {
+   "id": "q08",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-thread-safe-inference.md",
+    "ultralytics/guides/yolo-thread-safe-inference.md",
+    "ultralytics/integrations/onnx.md",
+    "ultralytics/integrations/paddlepaddle.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md"
+   ]
+  },
+  {
+   "id": "q09",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/models/yoloe.md",
+    "ultralytics/guides/ocr.md",
+    "ultralytics/usage/cfg.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/datasets/detect/globalwheat2020.md",
+    "ultralytics/datasets/detect/xview.md"
+   ]
+  },
+  {
+   "id": "q10",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/predict.md",
+    "supervision/detection/annotators.md",
+    "supervision/how_to/save_detections.md",
+    "ultralytics/modes/track.md",
+    "supervision/detection/tools/polygon_zone.md"
+   ]
+  },
+  {
+   "id": "q11",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/count_in_zone.md",
+    "ultralytics/guides/region-counting.md",
+    "ultralytics/guides/region-counting.md",
+    "ultralytics/guides/object-counting.md",
+    "ultralytics/guides/vertex-ai-deployment-with-docker.md",
+    "supervision/how_to/detect_and_annotate.md"
+   ]
+  },
+  {
+   "id": "q12",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/persistence.md",
+    "langgraph/add-memory.md",
+    "langgraph/stores.md",
+    "langgraph/persistence.md",
+    "langgraph/stores.md",
+    "langgraph/add-memory.md"
+   ]
+  },
+  {
+   "id": "q13",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/sql-agent.md",
+    "langgraph/interrupts.md",
+    "langgraph/interrupts.md",
+    "langgraph/test.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/errors/INVALID_CHAT_HISTORY.md"
+   ]
+  },
+  {
+   "id": "q14",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.3333333333333333,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/model-testing.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/thinking-in-graph-api.md",
+    "ultralytics/guides/model-yaml-config.md"
+   ]
+  },
+  {
+   "id": "q15",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.3333333333333333,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "ultralytics/guides/yolo-data-augmentation.md",
+    "langgraph/checkpointers.md",
+    "langgraph/interrupts.md",
+    "ultralytics/integrations/vscode.md",
+    "ultralytics/guides/steps-of-a-cv-project.md"
+   ]
+  },
+  {
+   "id": "q16",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/graph-api.md",
+    "ultralytics/guides/region-counting.md",
+    "supervision/metrics/common_values.md",
+    "ultralytics/guides/model-training-tips.md"
+   ]
+  },
+  {
+   "id": "q17",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api-state.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/checkpointers.md",
+    "langgraph/backward-compatibility.md"
+   ]
+  },
+  {
+   "id": "q18",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/event-streaming.md",
+    "langgraph/add-memory.md",
+    "langgraph/frontend/custom-stream-channels.md",
+    "langgraph/interrupts.md",
+    "langgraph/streaming.md",
+    "langgraph/stores.md"
+   ]
+  },
+  {
+   "id": "q19",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api-nodes.md",
+    "langgraph/agentic-rag.md",
+    "langgraph/fault-tolerance.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/fault-tolerance.md",
+    "langgraph/agentic-rag.md"
+   ]
+  },
+  {
+   "id": "q20",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/integrations/ncnn.md",
+    "ultralytics/integrations/litert.md",
+    "ultralytics/integrations/hailo.md",
+    "ultralytics/models/yolo27.md",
+    "ultralytics/models/yolov4.md",
+    "ultralytics/integrations/rockchip-rknn.md"
+   ]
+  },
+  {
+   "id": "q21",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/inference/index.md",
+    "ultralytics/modes/export.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/integrations/onnx.md",
+    "ultralytics/integrations/coreai.md",
+    "ultralytics/guides/yolo-architecture.md"
+   ]
+  },
+  {
+   "id": "q22",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/index.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/usage/python.md",
+    "ultralytics/index.md",
+    "supervision/how_to/track_objects.md"
+   ]
+  },
+  {
+   "id": "q23",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/detection/core.md",
+    "supervision/how_to/semantic_segmentation.md",
+    "supervision/how_to/detect_small_objects.md",
+    "supervision/detection/core.md",
+    "supervision/how_to/detect_small_objects.md"
+   ]
+  },
+  {
+   "id": "q24",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.3333333333333333,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/count_in_zone.md",
+    "supervision/faq.md",
+    "supervision/detection/tools/line_zone.md",
+    "supervision/detection/tools/line_zone.md",
+    "supervision/index.md",
+    "supervision/how_to/count_in_zone.md"
+   ]
+  },
+  {
+   "id": "q25",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/detection/tools/inference_slicer.md",
+    "supervision/detection/tools/inference_slicer.md",
+    "supervision/how_to/detect_small_objects.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "supervision/how_to/use_compact_masks.md",
+    "ultralytics/guides/sahi-tiled-inference.md"
+   ]
+  },
+  {
+   "id": "q26",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/save_detections.md",
+    "supervision/how_to/save_detections.md",
+    "supervision/detection/tools/save_detections.md",
+    "supervision/detection/tools/save_detections.md",
+    "ultralytics/guides/heatmaps.md",
+    "supervision/how_to/benchmark_a_model.md"
+   ]
+  },
+  {
+   "id": "q27",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/detection/utils/iou_and_nms.md",
+    "supervision/detection/utils/iou_and_nms.md",
+    "supervision/detection/metrics.md",
+    "supervision/how_to/benchmark_a_model.md",
+    "supervision/detection/core.md",
+    "ultralytics/modes/val.md"
+   ]
+  },
+  {
+   "id": "q28",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/detection/utils/iou_and_nms.md",
+    "supervision/how_to/detect_small_objects.md",
+    "supervision/detection/utils/iou_and_nms.md",
+    "supervision/detection/core.md",
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/count_in_zone.md"
+   ]
+  },
+  {
+   "id": "q29",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/models/yolo-nas.md",
+    "langgraph/persistence.md",
+    "ultralytics/guides/yolo-common-issues.md",
+    "ultralytics/models/yolov4.md",
+    "ultralytics/integrations/onnx.md",
+    "ultralytics/guides/index.md"
+   ]
+  },
+  {
+   "id": "q30",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/add-memory.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/errors/INVALID_CHAT_HISTORY.md"
+   ]
+  },
+  {
+   "id": "q31",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/graph-api-send-command.md",
+    "langgraph/graph-api-send-command.md",
+    "langgraph/thinking-in-graph-api.md"
+   ]
+  },
+  {
+   "id": "q32",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/errors/MISSING_CHECKPOINTER.md",
+    "ultralytics/guides/finetuning-guide.md",
+    "ultralytics/guides/model-testing.md",
+    "langgraph/use-subgraphs.md",
+    "ultralytics/guides/yolo-common-issues.md",
+    "langgraph/checkpointers.md"
+   ]
+  },
+  {
+   "id": "q33",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/checkpointers.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/event-streaming.md",
+    "ultralytics/guides/raspberry-pi.md"
+   ]
+  },
+  {
+   "id": "q34",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/functional-api.md",
+    "langgraph/backward-compatibility.md",
+    "langgraph/functional-api.md",
+    "langgraph/errors/MISSING_CHECKPOINTER.md",
+    "langgraph/pregel.md",
+    "langgraph/pregel.md"
+   ]
+  },
+  {
+   "id": "q35",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/checkpointers.md",
+    "langgraph/use-time-travel.md",
+    "langgraph/checkpointers.md",
+    "langgraph/use-time-travel.md",
+    "langgraph/add-memory.md",
+    "langgraph/graph-api-send-command.md"
+   ]
+  },
+  {
+   "id": "q36",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.3333333333333333,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/guides/end2end-detection.md",
+    "ultralytics/modes/predict.md",
+    "ultralytics/guides/sahi-tiled-inference.md",
+    "ultralytics/guides/yolo26-training-recipe.md",
+    "ultralytics/datasets/segment/package-seg.md"
+   ]
+  },
+  {
+   "id": "q37",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/datasets/segment/coco.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/integrations/google-colab.md",
+    "ultralytics/guides/yolo-data-augmentation.md"
+   ]
+  },
+  {
+   "id": "q38",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/faq.md",
+    "supervision/how_to/use_compact_masks.md",
+    "supervision/how_to/process_datasets.md",
+    "supervision/how_to/classify_images.md"
+   ]
+  },
+  {
+   "id": "q39",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/usage/python.md",
+    "ultralytics/tasks/detect.md",
+    "ultralytics/usage/python.md",
+    "ultralytics/datasets/obb/index.md",
+    "ultralytics/index.md",
+    "ultralytics/guides/index.md"
+   ]
+  },
+  {
+   "id": "q40",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/usage/callbacks.md",
+    "ultralytics/integrations/tensorboard.md",
+    "ultralytics/usage/callbacks.md",
+    "ultralytics/usage/engine.md",
+    "ultralytics/integrations/weights-biases.md",
+    "ultralytics/usage/engine.md"
+   ]
+  },
+  {
+   "id": "q41",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/integrations/tensorrt.md",
+    "ultralytics/modes/export.md",
+    "ultralytics/guides/index.md",
+    "ultralytics/guides/nvidia-jetson.md",
+    "ultralytics/integrations/tensorrt.md",
+    "ultralytics/guides/deepstream-nvidia-jetson.md"
+   ]
+  },
+  {
+   "id": "q42",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/models/yolo-world.md",
+    "ultralytics/tasks/detect.md",
+    "ultralytics/datasets/obb/index.md",
+    "ultralytics/guides/finetuning-guide.md",
+    "ultralytics/modes/train.md",
+    "ultralytics/usage/python.md"
+   ]
+  },
+  {
+   "id": "q43",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/detect/index.md",
+    "ultralytics/guides/coco-to-yolo.md",
+    "ultralytics/guides/coco-to-yolo.md",
+    "ultralytics/usage/simple-utilities.md",
+    "ultralytics/tasks/segment.md",
+    "ultralytics/guides/coco-json-training.md"
+   ]
+  },
+  {
+   "id": "q44",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/object-blurring.md",
+    "ultralytics/usage/cli.md",
+    "ultralytics/guides/object-blurring.md",
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/datasets/explorer/dashboard.md",
+    "ultralytics/guides/model-deployment-practices.md"
+   ]
+  },
+  {
+   "id": "q45",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/speed-estimation.md",
+    "supervision/how_to/count_in_zone.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/guides/defining-project-goals.md",
+    "ultralytics/guides/speed-estimation.md",
+    "ultralytics/solutions/index.md"
+   ]
+  },
+  {
+   "id": "q46",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/finetuning-guide.md",
+    "ultralytics/guides/hyperparameter-tuning.md",
+    "ultralytics/integrations/ray-tune.md",
+    "ultralytics/datasets/detect/songdo-vision.md",
+    "ultralytics/integrations/clearml.md",
+    "ultralytics/guides/hyperparameter-tuning.md"
+   ]
+  },
+  {
+   "id": "q47",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/kfold-cross-validation.md",
+    "ultralytics/guides/kfold-cross-validation.md",
+    "ultralytics/guides/index.md",
+    "ultralytics/models/yolo26.md",
+    "ultralytics/guides/parking-management.md",
+    "ultralytics/datasets/detect/coco.md"
+   ]
+  },
+  {
+   "id": "q48",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/benchmark_a_model.md",
+    "supervision/metrics/mean_average_precision.md",
+    "supervision/metrics/mean_average_precision.md",
+    "supervision/faq.md",
+    "supervision/metrics/mean_average_recall.md",
+    "ultralytics/guides/model-evaluation-insights.md"
+   ]
+  },
+  {
+   "id": "q49",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/classify/index.md",
+    "ultralytics/datasets/classify/index.md",
+    "ultralytics/integrations/ibm-watsonx.md",
+    "supervision/how_to/process_datasets.md",
+    "ultralytics/datasets/obb/songdo-vision-obb.md",
+    "ultralytics/datasets/detect/songdo-vision.md"
+   ]
+  },
+  {
+   "id": "q50",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/add-memory.md",
+    "langgraph/graph-api.md",
+    "langgraph/workflows-agents.md"
+   ]
+  },
+  {
+   "id": "q51",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/workflows-agents.md",
+    "langgraph/quickstart.md",
+    "langgraph/graph-api-nodes.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/workflows-agents.md"
+   ]
+  },
+  {
+   "id": "q52",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/agentic-rag.md",
+    "langgraph/agentic-rag.md",
+    "ultralytics/guides/model-training-tips.md",
+    "langgraph/frontend/custom-stream-channels.md",
+    "langgraph/workflows-agents.md",
+    "langgraph/quickstart.md"
+   ]
+  },
+  {
+   "id": "q53",
+   "mode": "bm25",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/test.md",
+    "langgraph/graph-api.md",
+    "langgraph/application-structure.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/graph-api.md",
+    "ultralytics/guides/defining-project-goals.md"
+   ]
+  },
+  {
+   "id": "q54",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 0.5,
+   "pages": [
+    "supervision/faq.md",
+    "supervision/how_to/count_in_zone.md",
+    "supervision/index.md",
+    "ultralytics/usage/cli.md",
+    "ultralytics/guides/object-counting.md",
+    "ultralytics/guides/analytics.md"
+   ]
+  },
+  {
+   "id": "q55",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.3333333333333333,
+   "group_recall": 0.5,
+   "pages": [
+    "ultralytics/datasets/track/index.md",
+    "ultralytics/modes/index.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/guides/yolo-common-issues.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/datasets/track/index.md"
+   ]
+  },
+  {
+   "id": "q56",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/guides/model-deployment-options.md",
+    "ultralytics/tasks/segment.md",
+    "ultralytics/modes/track.md",
+    "langgraph/agentic-rag.md",
+    "ultralytics/guides/deepstream-nvidia-jetson.md",
+    "ultralytics/guides/raspberry-pi.md"
+   ]
+  },
+  {
+   "id": "q57",
+   "mode": "bm25",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 0.5,
+   "pages": [
+    "supervision/how_to/benchmark_a_model.md",
+    "supervision/faq.md",
+    "ultralytics/guides/model-evaluation-insights.md",
+    "ultralytics/guides/yolo-performance-metrics.md",
+    "ultralytics/tasks/segment.md",
+    "supervision/how_to/benchmark_a_model.md"
+   ]
+  },
+  {
+   "id": "q01",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "supervision/faq.md",
+    "ultralytics/datasets/track/index.md",
+    "ultralytics/guides/speed-estimation.md",
+    "ultralytics/guides/heatmaps.md"
+   ]
+  },
+  {
+   "id": "q02",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/datasets/track/index.md",
+    "ultralytics/modes/track.md",
+    "supervision/how_to/track_objects.md",
+    "ultralytics/datasets/track/index.md"
+   ]
+  },
+  {
+   "id": "q03",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/raspberry-pi.md",
+    "ultralytics/guides/raspberry-pi.md",
+    "ultralytics/guides/model-testing.md",
+    "ultralytics/guides/nvidia-dali.md",
+    "ultralytics/guides/custom-trainer.md",
+    "ultralytics/guides/modal-quickstart.md"
+   ]
+  },
+  {
+   "id": "q04",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/usage/callbacks.md",
+    "ultralytics/integrations/tensorboard.md",
+    "ultralytics/guides/preprocessing-annotated-data.md",
+    "ultralytics/integrations/mlflow.md",
+    "ultralytics/integrations/mlflow.md"
+   ]
+  },
+  {
+   "id": "q05",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-data-augmentation.md",
+    "ultralytics/guides/preprocessing-annotated-data.md",
+    "ultralytics/guides/yolo-data-augmentation.md",
+    "ultralytics/integrations/albumentations.md",
+    "ultralytics/guides/preprocessing-annotated-data.md",
+    "ultralytics/guides/yolo26-training-recipe.md"
+   ]
+  },
+  {
+   "id": "q06",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-performance-metrics.md",
+    "ultralytics/guides/yolo-performance-metrics.md",
+    "ultralytics/guides/index.md",
+    "ultralytics/guides/model-testing.md",
+    "ultralytics/datasets/obb/index.md",
+    "ultralytics/integrations/tensorboard.md"
+   ]
+  },
+  {
+   "id": "q07",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/detect/visdrone.md",
+    "ultralytics/datasets/obb/dota-v2.md",
+    "ultralytics/guides/model-testing.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/guides/object-cropping.md"
+   ]
+  },
+  {
+   "id": "q08",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-thread-safe-inference.md",
+    "ultralytics/guides/yolo-thread-safe-inference.md",
+    "ultralytics/modes/predict.md",
+    "ultralytics/modes/predict.md",
+    "ultralytics/guides/streamlit-live-inference.md",
+    "ultralytics/models/yolov4.md"
+   ]
+  },
+  {
+   "id": "q09",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/guides/ocr.md",
+    "ultralytics/datasets/detect/coco.md",
+    "ultralytics/guides/ocr.md",
+    "ultralytics/datasets/detect/objects365.md",
+    "ultralytics/inference/index.md",
+    "ultralytics/integrations/index.md"
+   ]
+  },
+  {
+   "id": "q10",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "supervision/utils/image_window.md",
+    "ultralytics/modes/predict.md",
+    "supervision/utils/video.md",
+    "ultralytics/datasets/obb/index.md"
+   ]
+  },
+  {
+   "id": "q11",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/region-counting.md",
+    "ultralytics/guides/region-counting.md",
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/solutions/index.md",
+    "ultralytics/guides/object-counting.md"
+   ]
+  },
+  {
+   "id": "q12",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/checkpointers.md",
+    "langgraph/persistence.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/stores.md",
+    "langgraph/quickstart.md",
+    "langgraph/quickstart.md"
+   ]
+  },
+  {
+   "id": "q13",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/sql-agent.md",
+    "langgraph/interrupts.md",
+    "langgraph/quickstart.md",
+    "langgraph/interrupts.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/functional-api.md"
+   ]
+  },
+  {
+   "id": "q14",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/model-testing.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/use-graph-api.md"
+   ]
+  },
+  {
+   "id": "q15",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/models/yolo26.md",
+    "ultralytics/guides/export-non-yolo-models.md",
+    "ultralytics/integrations/mlflow.md",
+    "ultralytics/modes/train.md",
+    "ultralytics/models/yolo27.md",
+    "ultralytics/integrations/mlflow.md"
+   ]
+  },
+  {
+   "id": "q16",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "ultralytics/datasets/depth/tartanair.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/datasets/depth/hypersim.md",
+    "ultralytics/models/yolo26.md",
+    "ultralytics/datasets/track/index.md"
+   ]
+  },
+  {
+   "id": "q17",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.3333333333333333,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/tsne-embedding-visualization.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/thinking-in-graph-api.md"
+   ]
+  },
+  {
+   "id": "q18",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/usage/python.md",
+    "langgraph/stores.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/persistence.md",
+    "langgraph/add-memory.md",
+    "langgraph/add-memory.md"
+   ]
+  },
+  {
+   "id": "q19",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/fault-tolerance.md",
+    "langgraph/fault-tolerance.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api.md"
+   ]
+  },
+  {
+   "id": "q20",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/models/yolov4.md",
+    "ultralytics/models/yolov4.md",
+    "ultralytics/guides/nvidia-dali.md",
+    "ultralytics/datasets/classify/imagenet.md",
+    "ultralytics/guides/vision-eye.md",
+    "ultralytics/guides/yolo26-training-recipe.md"
+   ]
+  },
+  {
+   "id": "q21",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/guides/coco-to-yolo.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/streaming.md",
+    "ultralytics/guides/high-resolution-tiling.md"
+   ]
+  },
+  {
+   "id": "q22",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/index.md",
+    "supervision/faq.md",
+    "ultralytics/datasets/track/index.md",
+    "ultralytics/index.md"
+   ]
+  },
+  {
+   "id": "q23",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/filter_detections.md",
+    "supervision/faq.md",
+    "supervision/how_to/filter_detections.md",
+    "supervision/detection/core.md",
+    "supervision/detection/core.md",
+    "supervision/detection/annotators.md"
+   ]
+  },
+  {
+   "id": "q24",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.2,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/count_in_zone.md",
+    "supervision/index.md",
+    "ultralytics/guides/region-counting.md",
+    "supervision/faq.md",
+    "supervision/detection/tools/line_zone.md",
+    "supervision/how_to/count_in_zone.md"
+   ]
+  },
+  {
+   "id": "q25",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/modes/predict.md",
+    "ultralytics/guides/distance-calculation.md",
+    "ultralytics/guides/yolo26-training-recipe.md",
+    "ultralytics/models/yolo26.md",
+    "ultralytics/guides/sahi-tiled-inference.md",
+    "ultralytics/modes/predict.md"
+   ]
+  },
+  {
+   "id": "q26",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/save_detections.md",
+    "supervision/how_to/save_detections.md",
+    "supervision/detection/tools/save_detections.md",
+    "supervision/detection/tools/save_detections.md",
+    "supervision/utils/video.md",
+    "supervision/detection/annotators.md"
+   ]
+  },
+  {
+   "id": "q27",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/datasets/segment/index.md",
+    "ultralytics/modes/predict.md",
+    "ultralytics/models/yolov10.md",
+    "ultralytics/models/yolov8.md",
+    "ultralytics/integrations/index.md",
+    "ultralytics/models/yolo-world.md"
+   ]
+  },
+  {
+   "id": "q28",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.2,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/filter_detections.md",
+    "supervision/how_to/filter_detections.md",
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/detection/core.md",
+    "supervision/how_to/save_detections.md"
+   ]
+  },
+  {
+   "id": "q29",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/guides/model-testing.md",
+    "ultralytics/models/yolov4.md",
+    "ultralytics/models/index.md",
+    "ultralytics/guides/kfold-cross-validation.md",
+    "langgraph/thinking-in-graph-api.md",
+    "ultralytics/guides/yolo-common-issues.md"
+   ]
+  },
+  {
+   "id": "q30",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api-state.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/graph-api.md",
+    "langgraph/quickstart.md",
+    "langgraph/graph-api-send-command.md"
+   ]
+  },
+  {
+   "id": "q31",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/graph-api-send-command.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/thinking-in-graph-api.md"
+   ]
+  },
+  {
+   "id": "q32",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/datasets/depth/index.md",
+    "ultralytics/guides/vision-eye.md",
+    "ultralytics/guides/yolo26-training-recipe.md",
+    "ultralytics/datasets/detect/coco8.md",
+    "langgraph/interrupts.md",
+    "ultralytics/modes/predict.md"
+   ]
+  },
+  {
+   "id": "q33",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.16666666666666666,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/thinking-in-graph-api.md",
+    "ultralytics/guides/yolo26-training-recipe.md",
+    "ultralytics/models/yolo-nas.md",
+    "ultralytics/tasks/classify.md",
+    "langgraph/checkpointers.md"
+   ]
+  },
+  {
+   "id": "q34",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/functional-api.md",
+    "langgraph/functional-api.md",
+    "langgraph/backward-compatibility.md",
+    "ultralytics/datasets/explorer/api.md",
+    "langgraph/pregel.md",
+    "langgraph/errors/MISSING_CHECKPOINTER.md"
+   ]
+  },
+  {
+   "id": "q35",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/modes/predict.md",
+    "ultralytics/guides/object-cropping.md",
+    "ultralytics/datasets/segment/index.md",
+    "ultralytics/models/yolov8.md",
+    "ultralytics/models/yolov10.md",
+    "ultralytics/models/yolo26.md"
+   ]
+  },
+  {
+   "id": "q36",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/predict.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/modes/train.md",
+    "ultralytics/guides/yolo26-training-recipe.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/guides/model-training-tips.md"
+   ]
+  },
+  {
+   "id": "q37",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/guides/yolo26-training-recipe.md",
+    "ultralytics/guides/coco-to-yolo.md",
+    "ultralytics/models/yolov10.md",
+    "ultralytics/guides/yolo-data-augmentation.md"
+   ]
+  },
+  {
+   "id": "q38",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/process_datasets.md",
+    "supervision/how_to/classify_images.md",
+    "supervision/faq.md",
+    "supervision/how_to/detect_small_objects.md"
+   ]
+  },
+  {
+   "id": "q39",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/usage/python.md",
+    "ultralytics/tasks/detect.md",
+    "ultralytics/index.md",
+    "ultralytics/modes/val.md",
+    "ultralytics/usage/python.md",
+    "ultralytics/guides/model-yaml-config.md"
+   ]
+  },
+  {
+   "id": "q40",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/usage/callbacks.md",
+    "ultralytics/usage/callbacks.md",
+    "ultralytics/usage/engine.md",
+    "ultralytics/integrations/tensorboard.md",
+    "ultralytics/integrations/ray-tune.md",
+    "ultralytics/integrations/tensorboard.md"
+   ]
+  },
+  {
+   "id": "q41",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/nvidia-jetson.md",
+    "ultralytics/guides/deepstream-nvidia-jetson.md",
+    "ultralytics/guides/nvidia-jetson.md",
+    "ultralytics/guides/deepstream-nvidia-jetson.md",
+    "ultralytics/integrations/tensorrt.md",
+    "ultralytics/integrations/tensorrt.md"
+   ]
+  },
+  {
+   "id": "q42",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.2,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/usage/python.md",
+    "ultralytics/datasets/classify/index.md",
+    "ultralytics/datasets/detect/index.md",
+    "ultralytics/datasets/pose/index.md",
+    "ultralytics/tasks/detect.md",
+    "ultralytics/index.md"
+   ]
+  },
+  {
+   "id": "q43",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/detect/index.md",
+    "ultralytics/guides/coco-to-yolo.md",
+    "ultralytics/guides/coco-to-yolo.md",
+    "ultralytics/usage/simple-utilities.md",
+    "ultralytics/datasets/segment/index.md",
+    "ultralytics/usage/simple-utilities.md"
+   ]
+  },
+  {
+   "id": "q44",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/guides/speed-estimation.md",
+    "ultralytics/guides/analytics.md",
+    "ultralytics/guides/heatmaps.md",
+    "ultralytics/guides/distance-calculation.md",
+    "supervision/how_to/track_objects.md"
+   ]
+  },
+  {
+   "id": "q45",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/speed-estimation.md",
+    "ultralytics/guides/speed-estimation.md",
+    "ultralytics/datasets/detect/tt100k.md",
+    "ultralytics/datasets/detect/tt100k.md",
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/guides/defining-project-goals.md"
+   ]
+  },
+  {
+   "id": "q46",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.3333333333333333,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/finetuning-guide.md",
+    "ultralytics/usage/python.md",
+    "ultralytics/guides/hyperparameter-tuning.md",
+    "ultralytics/integrations/ray-tune.md",
+    "ultralytics/guides/preprocessing-annotated-data.md",
+    "ultralytics/datasets/detect/index.md"
+   ]
+  },
+  {
+   "id": "q47",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/kfold-cross-validation.md",
+    "ultralytics/guides/kfold-cross-validation.md",
+    "ultralytics/models/yolo26.md",
+    "ultralytics/datasets/classify/caltech101.md",
+    "ultralytics/datasets/classify/caltech256.md",
+    "ultralytics/modes/val.md"
+   ]
+  },
+  {
+   "id": "q48",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/metrics/mean_average_precision.md",
+    "supervision/metrics/mean_average_recall.md",
+    "supervision/metrics/mean_average_precision.md",
+    "supervision/metrics/precision.md",
+    "supervision/metrics/recall.md",
+    "supervision/metrics/f1_score.md"
+   ]
+  },
+  {
+   "id": "q49",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/datasets/classify/cifar100.md",
+    "ultralytics/datasets/classify/cifar10.md",
+    "ultralytics/datasets/classify/mnist.md",
+    "ultralytics/datasets/classify/caltech101.md",
+    "ultralytics/datasets/classify/caltech256.md",
+    "ultralytics/datasets/classify/index.md"
+   ]
+  },
+  {
+   "id": "q50",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/thinking-in-graph-api.md"
+   ]
+  },
+  {
+   "id": "q51",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/workflows-agents.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/thinking-in-graph-api.md"
+   ]
+  },
+  {
+   "id": "q52",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/agentic-rag.md",
+    "langgraph/agentic-rag.md",
+    "langgraph/sql-agent.md",
+    "langgraph/sql-agent.md",
+    "langgraph/quickstart.md",
+    "langgraph/quickstart.md"
+   ]
+  },
+  {
+   "id": "q53",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "langgraph/use-graph-api.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/graph-api.md",
+    "ultralytics/usage/python.md",
+    "langgraph/graph-api.md",
+    "langgraph/thinking-in-graph-api.md"
+   ]
+  },
+  {
+   "id": "q54",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 0.5,
+   "pages": [
+    "supervision/how_to/count_in_zone.md",
+    "supervision/index.md",
+    "ultralytics/usage/cli.md",
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/guides/analytics.md",
+    "supervision/how_to/count_in_zone.md"
+   ]
+  },
+  {
+   "id": "q55",
+   "mode": "dense",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 0.5,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/datasets/track/index.md",
+    "ultralytics/datasets/track/index.md",
+    "supervision/faq.md",
+    "ultralytics/modes/index.md"
+   ]
+  },
+  {
+   "id": "q56",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "langgraph/sql-agent.md",
+    "langgraph/studio.md",
+    "langgraph/event-streaming.md",
+    "langgraph/observability.md",
+    "langgraph/agentic-rag.md",
+    "langgraph/overview.md"
+   ]
+  },
+  {
+   "id": "q57",
+   "mode": "dense",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 0.5,
+   "pages": [
+    "ultralytics/guides/model-evaluation-insights.md",
+    "ultralytics/guides/model-evaluation-insights.md",
+    "ultralytics/tasks/segment.md",
+    "ultralytics/guides/yolo-performance-metrics.md",
+    "supervision/how_to/benchmark_a_model.md",
+    "supervision/faq.md"
+   ]
+  },
+  {
+   "id": "q01",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/datasets/track/index.md",
+    "supervision/detection/tools/smoother.md",
+    "ultralytics/guides/heatmaps.md",
+    "ultralytics/inference/index.md"
+   ]
+  },
+  {
+   "id": "q02",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/track/index.md",
+    "ultralytics/modes/track.md",
+    "supervision/detection/tools/polygon_zone.md",
+    "ultralytics/modes/track.md",
+    "supervision/detection/tools/line_zone.md",
+    "supervision/detection/tools/inference_slicer.md"
+   ]
+  },
+  {
+   "id": "q03",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/raspberry-pi.md",
+    "ultralytics/guides/raspberry-pi.md",
+    "ultralytics/integrations/nxp.md",
+    "ultralytics/guides/yolo-common-issues.md",
+    "ultralytics/integrations/ncnn.md",
+    "ultralytics/guides/model-testing.md"
+   ]
+  },
+  {
+   "id": "q04",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/usage/callbacks.md",
+    "ultralytics/integrations/ray-tune.md",
+    "ultralytics/integrations/tensorboard.md",
+    "supervision/how_to/benchmark_a_model.md",
+    "ultralytics/integrations/mlflow.md"
+   ]
+  },
+  {
+   "id": "q05",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-data-augmentation.md",
+    "ultralytics/guides/yolo-data-augmentation.md",
+    "ultralytics/guides/preprocessing-annotated-data.md",
+    "ultralytics/integrations/albumentations.md",
+    "ultralytics/integrations/albumentations.md",
+    "ultralytics/modes/train.md"
+   ]
+  },
+  {
+   "id": "q06",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-performance-metrics.md",
+    "ultralytics/guides/yolo-performance-metrics.md",
+    "ultralytics/tasks/detect.md",
+    "ultralytics/modes/val.md",
+    "ultralytics/guides/model-evaluation-insights.md",
+    "ultralytics/guides/region-counting.md"
+   ]
+  },
+  {
+   "id": "q07",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/detect/visdrone.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/guides/object-cropping.md",
+    "ultralytics/datasets/obb/dota-v2.md",
+    "ultralytics/guides/model-testing.md"
+   ]
+  },
+  {
+   "id": "q08",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/yolo-thread-safe-inference.md",
+    "ultralytics/guides/yolo-thread-safe-inference.md",
+    "ultralytics/modes/predict.md",
+    "ultralytics/integrations/onnx.md",
+    "ultralytics/integrations/paddlepaddle.md",
+    "ultralytics/modes/track.md"
+   ]
+  },
+  {
+   "id": "q09",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.3333333333333333,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/ocr.md",
+    "ultralytics/inference/index.md",
+    "ultralytics/models/yoloe.md",
+    "ultralytics/datasets/detect/coco.md",
+    "ultralytics/usage/cfg.md",
+    "ultralytics/guides/ocr.md"
+   ]
+  },
+  {
+   "id": "q10",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/predict.md",
+    "supervision/detection/tools/polygon_zone.md",
+    "ultralytics/guides/vision-eye.md",
+    "supervision/detection/annotators.md"
+   ]
+  },
+  {
+   "id": "q11",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/region-counting.md",
+    "ultralytics/guides/region-counting.md",
+    "supervision/how_to/count_in_zone.md",
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/guides/heatmaps.md"
+   ]
+  },
+  {
+   "id": "q12",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/stores.md",
+    "langgraph/persistence.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/checkpointers.md",
+    "langgraph/quickstart.md",
+    "langgraph/stores.md"
+   ]
+  },
+  {
+   "id": "q13",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/sql-agent.md",
+    "langgraph/interrupts.md",
+    "langgraph/interrupts.md",
+    "langgraph/quickstart.md",
+    "langgraph/functional-api.md",
+    "langgraph/thinking-in-graph-api.md"
+   ]
+  },
+  {
+   "id": "q14",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/model-testing.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/thinking-in-graph-api.md",
+    "ultralytics/guides/model-evaluation-insights.md"
+   ]
+  },
+  {
+   "id": "q15",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/checkpointers.md",
+    "ultralytics/models/yolo26.md",
+    "ultralytics/guides/yolo-data-augmentation.md",
+    "ultralytics/guides/export-non-yolo-models.md",
+    "ultralytics/integrations/mlflow.md"
+   ]
+  },
+  {
+   "id": "q16",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/use-graph-api.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/guides/region-counting.md",
+    "supervision/metrics/common_values.md",
+    "ultralytics/datasets/track/index.md"
+   ]
+  },
+  {
+   "id": "q17",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api-state.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/checkpointers.md",
+    "langgraph/checkpointers.md"
+   ]
+  },
+  {
+   "id": "q18",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/stores.md",
+    "langgraph/event-streaming.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/add-memory.md",
+    "langgraph/add-memory.md",
+    "langgraph/graph-api.md"
+   ]
+  },
+  {
+   "id": "q19",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/fault-tolerance.md",
+    "langgraph/graph-api-nodes.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/fault-tolerance.md",
+    "langgraph/graph-api.md",
+    "langgraph/interrupts.md"
+   ]
+  },
+  {
+   "id": "q20",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/models/yolov4.md",
+    "ultralytics/models/yolo27.md",
+    "ultralytics/integrations/litert.md",
+    "ultralytics/guides/yolo26-training-recipe.md",
+    "ultralytics/integrations/ncnn.md",
+    "ultralytics/datasets/detect/lvis.md"
+   ]
+  },
+  {
+   "id": "q21",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/integrations/onnx.md",
+    "ultralytics/inference/index.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/models/yolo-world.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/modes/export.md"
+   ]
+  },
+  {
+   "id": "q22",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/index.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/modes/track.md",
+    "supervision/faq.md",
+    "ultralytics/index.md",
+    "ultralytics/datasets/track/index.md"
+   ]
+  },
+  {
+   "id": "q23",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/detect_small_objects.md",
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/filter_detections.md",
+    "supervision/detection/core.md",
+    "supervision/faq.md",
+    "supervision/how_to/semantic_segmentation.md"
+   ]
+  },
+  {
+   "id": "q24",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/count_in_zone.md",
+    "supervision/faq.md",
+    "supervision/index.md",
+    "supervision/detection/tools/line_zone.md",
+    "supervision/detection/tools/line_zone.md",
+    "ultralytics/guides/region-counting.md"
+   ]
+  },
+  {
+   "id": "q25",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/predict.md",
+    "supervision/detection/tools/inference_slicer.md",
+    "supervision/detection/tools/inference_slicer.md",
+    "ultralytics/guides/sahi-tiled-inference.md",
+    "ultralytics/guides/distance-calculation.md",
+    "supervision/how_to/detect_small_objects.md"
+   ]
+  },
+  {
+   "id": "q26",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/save_detections.md",
+    "supervision/how_to/save_detections.md",
+    "supervision/detection/tools/save_detections.md",
+    "supervision/detection/tools/save_detections.md",
+    "supervision/utils/video.md",
+    "ultralytics/guides/heatmaps.md"
+   ]
+  },
+  {
+   "id": "q27",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/detection/utils/iou_and_nms.md",
+    "ultralytics/datasets/segment/index.md",
+    "supervision/detection/utils/iou_and_nms.md",
+    "ultralytics/modes/predict.md",
+    "ultralytics/models/yolov10.md",
+    "supervision/detection/metrics.md"
+   ]
+  },
+  {
+   "id": "q28",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/detection/utils/iou_and_nms.md",
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/filter_detections.md",
+    "supervision/how_to/count_in_zone.md",
+    "supervision/faq.md"
+   ]
+  },
+  {
+   "id": "q29",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.25,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/models/yolov4.md",
+    "ultralytics/guides/yolo-common-issues.md",
+    "ultralytics/models/yolo-nas.md",
+    "langgraph/persistence.md",
+    "ultralytics/guides/index.md",
+    "ultralytics/guides/model-testing.md"
+   ]
+  },
+  {
+   "id": "q30",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/graph-api.md",
+    "langgraph/add-memory.md",
+    "langgraph/quickstart.md"
+   ]
+  },
+  {
+   "id": "q31",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/graph-api.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/graph-api-send-command.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/checkpointers.md"
+   ]
+  },
+  {
+   "id": "q32",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/depth/index.md",
+    "langgraph/errors/MISSING_CHECKPOINTER.md",
+    "ultralytics/guides/finetuning-guide.md",
+    "ultralytics/guides/vision-eye.md",
+    "ultralytics/guides/model-testing.md",
+    "ultralytics/guides/yolo26-training-recipe.md"
+   ]
+  },
+  {
+   "id": "q33",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/checkpointers.md",
+    "langgraph/event-streaming.md",
+    "langgraph/graph-api.md",
+    "ultralytics/usage/python.md",
+    "langgraph/graph-api-state.md",
+    "langgraph/thinking-in-graph-api.md"
+   ]
+  },
+  {
+   "id": "q34",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/functional-api.md",
+    "langgraph/functional-api.md",
+    "langgraph/backward-compatibility.md",
+    "langgraph/errors/MISSING_CHECKPOINTER.md",
+    "langgraph/pregel.md",
+    "langgraph/pregel.md"
+   ]
+  },
+  {
+   "id": "q35",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/checkpointers.md",
+    "ultralytics/modes/predict.md",
+    "langgraph/use-time-travel.md",
+    "ultralytics/guides/object-cropping.md",
+    "langgraph/checkpointers.md",
+    "ultralytics/datasets/segment/index.md"
+   ]
+  },
+  {
+   "id": "q36",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/modes/predict.md",
+    "ultralytics/guides/yolo26-training-recipe.md",
+    "ultralytics/guides/end2end-detection.md",
+    "ultralytics/modes/train.md",
+    "ultralytics/datasets/segment/package-seg.md"
+   ]
+  },
+  {
+   "id": "q37",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/high-resolution-tiling.md",
+    "ultralytics/modes/train.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/guides/model-training-tips.md",
+    "ultralytics/datasets/segment/coco.md",
+    "ultralytics/guides/yolo26-training-recipe.md"
+   ]
+  },
+  {
+   "id": "q38",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/detect_and_annotate.md",
+    "supervision/how_to/process_datasets.md",
+    "supervision/faq.md",
+    "supervision/how_to/classify_images.md",
+    "supervision/how_to/detect_small_objects.md"
+   ]
+  },
+  {
+   "id": "q39",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.16666666666666666,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/usage/python.md",
+    "ultralytics/tasks/detect.md",
+    "ultralytics/usage/python.md",
+    "ultralytics/index.md",
+    "ultralytics/datasets/obb/index.md",
+    "ultralytics/modes/val.md"
+   ]
+  },
+  {
+   "id": "q40",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/usage/callbacks.md",
+    "ultralytics/usage/callbacks.md",
+    "ultralytics/usage/engine.md",
+    "ultralytics/integrations/tensorboard.md",
+    "ultralytics/usage/engine.md",
+    "ultralytics/integrations/ray-tune.md"
+   ]
+  },
+  {
+   "id": "q41",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/nvidia-jetson.md",
+    "ultralytics/guides/deepstream-nvidia-jetson.md",
+    "ultralytics/integrations/tensorrt.md",
+    "ultralytics/integrations/tensorrt.md",
+    "ultralytics/guides/deepstream-nvidia-jetson.md",
+    "ultralytics/guides/nvidia-jetson.md"
+   ]
+  },
+  {
+   "id": "q42",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/usage/python.md",
+    "ultralytics/tasks/detect.md",
+    "ultralytics/models/yolo-world.md",
+    "ultralytics/datasets/obb/index.md",
+    "ultralytics/datasets/classify/index.md",
+    "ultralytics/datasets/pose/index.md"
+   ]
+  },
+  {
+   "id": "q43",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/datasets/detect/index.md",
+    "ultralytics/guides/coco-to-yolo.md",
+    "ultralytics/usage/simple-utilities.md",
+    "ultralytics/guides/coco-to-yolo.md",
+    "ultralytics/datasets/segment/index.md",
+    "ultralytics/guides/coco-json-training.md"
+   ]
+  },
+  {
+   "id": "q44",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/trackzone.md",
+    "ultralytics/guides/object-blurring.md",
+    "ultralytics/guides/object-blurring.md",
+    "ultralytics/guides/heatmaps.md",
+    "ultralytics/usage/cli.md",
+    "ultralytics/datasets/explorer/dashboard.md"
+   ]
+  },
+  {
+   "id": "q45",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/speed-estimation.md",
+    "ultralytics/guides/speed-estimation.md",
+    "ultralytics/guides/trackzone.md",
+    "supervision/how_to/count_in_zone.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/guides/defining-project-goals.md"
+   ]
+  },
+  {
+   "id": "q46",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 0.5,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/finetuning-guide.md",
+    "ultralytics/guides/hyperparameter-tuning.md",
+    "ultralytics/integrations/ray-tune.md",
+    "ultralytics/usage/python.md",
+    "ultralytics/guides/hyperparameter-tuning.md",
+    "ultralytics/guides/model-evaluation-insights.md"
+   ]
+  },
+  {
+   "id": "q47",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/guides/kfold-cross-validation.md",
+    "ultralytics/guides/kfold-cross-validation.md",
+    "ultralytics/models/yolo26.md",
+    "ultralytics/datasets/classify/caltech101.md",
+    "ultralytics/datasets/classify/caltech256.md",
+    "ultralytics/guides/index.md"
+   ]
+  },
+  {
+   "id": "q48",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "supervision/metrics/mean_average_precision.md",
+    "supervision/metrics/mean_average_precision.md",
+    "supervision/metrics/mean_average_recall.md",
+    "supervision/how_to/benchmark_a_model.md",
+    "supervision/metrics/precision.md",
+    "supervision/how_to/benchmark_a_model.md"
+   ]
+  },
+  {
+   "id": "q49",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "ultralytics/datasets/classify/index.md",
+    "ultralytics/datasets/classify/index.md",
+    "ultralytics/datasets/classify/cifar100.md",
+    "ultralytics/datasets/classify/cifar10.md",
+    "ultralytics/datasets/depth/kitti.md",
+    "ultralytics/datasets/classify/mnist.md"
+   ]
+  },
+  {
+   "id": "q50",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/use-graph-api.md",
+    "langgraph/graph-api-control-flow.md",
+    "langgraph/graph-api.md",
+    "langgraph/agentic-rag.md"
+   ]
+  },
+  {
+   "id": "q51",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/graph-api.md",
+    "langgraph/workflows-agents.md",
+    "langgraph/graph-api.md",
+    "langgraph/graph-api-nodes.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/workflows-agents.md"
+   ]
+  },
+  {
+   "id": "q52",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "langgraph/agentic-rag.md",
+    "langgraph/agentic-rag.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/quickstart.md",
+    "langgraph/sql-agent.md",
+    "langgraph/sql-agent.md"
+   ]
+  },
+  {
+   "id": "q53",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/thinking-in-graph-api.md",
+    "langgraph/graph-api.md",
+    "ultralytics/guides/steps-of-a-cv-project.md",
+    "ultralytics/guides/model-testing.md",
+    "langgraph/use-graph-api.md"
+   ]
+  },
+  {
+   "id": "q54",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 0.5,
+   "pages": [
+    "supervision/how_to/count_in_zone.md",
+    "supervision/index.md",
+    "ultralytics/guides/analytics.md",
+    "supervision/faq.md",
+    "ultralytics/usage/cli.md",
+    "ultralytics/usage/cli.md"
+   ]
+  },
+  {
+   "id": "q55",
+   "mode": "hybrid",
+   "hit@1": 1.0,
+   "hit@3": 1.0,
+   "hit@6": 1.0,
+   "mrr": 1.0,
+   "group_recall": 1.0,
+   "pages": [
+    "ultralytics/modes/track.md",
+    "ultralytics/datasets/track/index.md",
+    "ultralytics/modes/index.md",
+    "ultralytics/modes/track.md",
+    "ultralytics/datasets/track/index.md",
+    "supervision/how_to/track_objects.md"
+   ]
+  },
+  {
+   "id": "q56",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 0.0,
+   "mrr": 0.0,
+   "group_recall": 0.0,
+   "pages": [
+    "langgraph/sql-agent.md",
+    "langgraph/agentic-rag.md",
+    "langgraph/thinking-in-graph-api.md",
+    "ultralytics/guides/model-deployment-options.md",
+    "ultralytics/tasks/segment.md",
+    "langgraph/studio.md"
+   ]
+  },
+  {
+   "id": "q57",
+   "mode": "hybrid",
+   "hit@1": 0.0,
+   "hit@3": 0.0,
+   "hit@6": 1.0,
+   "mrr": 0.16666666666666666,
+   "group_recall": 0.5,
+   "pages": [
+    "supervision/how_to/benchmark_a_model.md",
+    "supervision/faq.md",
+    "ultralytics/tasks/segment.md",
+    "ultralytics/guides/model-evaluation-insights.md",
+    "ultralytics/guides/model-evaluation-insights.md",
+    "ultralytics/guides/yolo-performance-metrics.md"
+   ]
+  }
+ ]
+}

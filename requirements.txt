@@ -1,0 +1,15 @@
+# agent + models
+langchain>=1.5,<2
+langgraph>=1.3,<2
+langchain-openai>=1.8,<2
+langchain-anthropic>=1.9,<2    # optional: TUTOR_CHAT_MODEL=anthropic:...
+openai>=2
+# retrieval
+numpy>=2
+rank-bm25>=0.2.2
+scikit-learn>=1.5              # local:lsa embeddings (offline baseline)
+pyyaml>=6
+# app
+fastapi>=0.115
+uvicorn>=0.30
+python-dotenv>=1.0
