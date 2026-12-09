@@ -35,6 +35,8 @@ from tutor.retrieve import get_retriever
 from tutor.settings import CHAT_MODEL, EMBEDDINGS, JUDGE_MODEL, PAGES_FILE
 
 HERE = Path(__file__).parent
+# The judge must see everything the tutor saw, or claims from later tool calls look ungrounded.
+JUDGE_CONTEXT_CHARS = 80_000
 LINK = re.compile(r"\]\((https?://[^)\s]+)\)")
 
 ONE_SHOT_PROMPT = """You are a tutor for Ultralytics YOLO, Roboflow Supervision and LangGraph.
@@ -96,7 +98,7 @@ def score(q: dict, trace: AnswerTrace, judge, url_to_page: dict[str, str]) -> di
     gold = {p for group in q["gold"] for p in group}
     grade: Grade = judge.invoke(JUDGE_PROMPT.format(
         question=q["question"], facts="; ".join(q["facts"]), category=q["category"],
-        context="\n\n".join(trace.retrieved_text)[:12_000], answer=trace.answer[:6_000]))
+        context="\n\n".join(trace.retrieved_text)[:JUDGE_CONTEXT_CHARS], answer=trace.answer[:6_000]))
     return {
         "id": q["id"], "category": q["category"],
         "correct": grade.correct, "grounded": float(grade.grounded), "judge_reason": grade.reason,
@@ -104,6 +106,7 @@ def score(q: dict, trace: AnswerTrace, judge, url_to_page: dict[str, str]) -> di
         "gold_found": float(any(url_to_page.get(u) in gold for u in retrieved)) if gold else None,
         "seconds": trace.seconds, "tool_calls": len(trace.tool_calls),
         "tokens": trace.input_tokens + trace.output_tokens, "answer": trace.answer,
+        "context_chars": sum(len(t) for t in trace.retrieved_text),
     }
 
 

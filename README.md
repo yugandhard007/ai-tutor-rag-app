@@ -55,24 +55,57 @@ See [docs/architecture.md](docs/architecture.md) for the request flow and the de
 
 ### Retrieval (57 questions with labelled gold pages)
 
-Page-level hit rate in the top 6 passages the agent receives. `local:lsa` is an offline TF-IDF+SVD
-baseline used in CI; the neural-embedding row is produced with `make eval-retrieval`.
+Page-level hit rate in the top 6 passages the agent receives. The "dense" ranker here is `local:lsa`,
+an offline TF-IDF + SVD embedding that needs no API key (also used in CI). Neural embeddings
+(`EMB=openai:text-embedding-3-small`) are supported but have not been benchmarked yet.
 
 | embeddings | mode | hit@1 | hit@3 | hit@6 | MRR |
 |---|---|---|---|---|---|
 | local:lsa | BM25 only | 0.58 | 0.86 | 0.91 | 0.72 |
 | local:lsa | dense only | 0.49 | 0.58 | 0.74 | 0.56 |
 | local:lsa | hybrid (RRF) | 0.53 | 0.82 | 0.91 | 0.69 |
-| openai:text-embedding-3-small | hybrid (RRF) | _pending run_ | | | |
 
 By question type (hit@6, hybrid, `local:lsa`): exact API names 1.00, paraphrased questions 0.90,
 how-to tasks 0.85, multi-source questions 0.50 (share of parts found). One search rarely covers a
 question that spans two libraries, which is the case the agent's multi-query loop is built for.
 
-### End to end (agent vs one-shot RAG)
+### End to end: agent vs one-shot RAG (60 questions)
 
-_Pending: `make eval-answers` with an API key. Reports correctness and groundedness (LLM judge),
-refusals on out-of-scope questions, link validity, latency, tool calls and tokens._
+Both systems use the same model, `anthropic:claude-haiku-5-5`, and the same hybrid retriever
+(BM25 + `local:lsa`). The one-shot baseline retrieves once and answers; the agent chooses its own
+searches and page reads. Scored by an LLM judge (the same Haiku model) against expected facts, plus
+automatic checks. Raw results: [`evals/results/`](evals/results/).
+
+| metric | agent | one-shot |
+|---|---|---|
+| correct, in-scope questions (n=57) | **0.91** | 0.78 |
+| declines out-of-scope questions (n=3) | **3/3** | 2.5/3 |
+| a gold page was retrieved | **1.00** | 0.91 |
+| every link in the answer came from a tool | 0.90 | 1.00 |
+| grounded (judge) | 0.35 ⚠️ | 0.93 |
+| median latency | 7.5 s | 3.9 s |
+| tool calls per question | 2.7 | 0 |
+| tokens per question | 16.5k | 3.4k |
+
+Correctness by question type (agent / one-shot): how-to 0.92 / 0.65, paraphrased 0.88 / 0.75,
+exact API names 0.98 / 0.90, multi-library 0.75 / 0.75.
+
+What this says:
+
+- **The agent answers more questions correctly (+13 points), mostly on how-to and paraphrased
+  questions**, where a second search or a full-page read finds what one retrieval missed. It costs
+  about 2× the latency and 5× the tokens.
+- **Its grounding score is not trustworthy in this run.** The first harness cut the judge's view of
+  the retrieved text at 12k characters, while the agent reads about three tools' worth of docs, so
+  claims from its later reads could not be checked. 39 of 60 agent answers were marked ungrounded;
+  29 of those were also marked fully correct, and 11 of the judge's reasons point at the truncated
+  context. The harness now gives the judge up to 80k characters, so the next run measures this
+  properly. Until then, treat 0.35 as a floor, not a finding.
+- **10% of agent answers contained a link it built itself** (a guessed `#anchor`, or a page found by
+  literal search that returned no URL). Fixed since: `find_in_docs` now returns page URLs, and the
+  prompt forbids constructing links.
+- Multi-library questions are the weakest category for both systems. Query decomposition and a
+  re-ranker are the next things to try.
 
 ## Run it
 
@@ -123,7 +156,7 @@ tests/                 pytest suite
 ## Limitations and next steps
 
 - The eval set is small (60 questions) and hand-labelled; a page can answer a question without being
-  listed as gold. Growing it with real learner questions is the next step.
+  listed as gold. The judge is the same model as the tutor; a stronger, different judge would be fairer. Growing it with real learner questions is the next step.
 - A cross-encoder re-ranker and query rewriting for multi-library questions are the obvious
   retrieval upgrades; the harness is in place to measure them.
 - Memory is in-process; production would use a Postgres checkpointer.

@@ -66,9 +66,14 @@ def find_in_docs(text: str, source: str | None = None) -> tuple[str, list[dict]]
     """Case-insensitive literal search for an exact name, parameter or error message.
     Optionally limit to one source: ultralytics, supervision or langgraph."""
     try:
-        return doctools.find_in_docs(text, source), []
+        hits = doctools.find_in_docs(text, source)
     except doctools.DocToolError as err:
         return f"error: {err}", []
+    pages = doctools.page_index()
+    hit_ids = dict.fromkeys(line.split(":", 1)[0] for line in hits.splitlines() if line.split(":", 1)[0] in pages)
+    urls = "\n".join(f"{pid} -> {pages[pid]['url']}" for pid in hit_ids)
+    citations = [{"title": pages[pid]["title"], "url": pages[pid]["url"], "source": pages[pid]["source"]} for pid in hit_ids]
+    return (hits + (f"\n\nPage URLs:\n{urls}" if urls else "")), citations
 
 
 @tool(response_format="content_and_artifact")
